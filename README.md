@@ -4,6 +4,8 @@ Program dla DJ-ów pracujących z Rekordboxem: analiza biblioteki, tagi i gatunk
 
 To repozytorium służy do publikowania gotowych wersji programu. Kod źródłowy jest prywatny.
 
+[![Postaw mi kawę](https://img.shields.io/badge/Postaw%20mi%20kaw%C4%99-FF7448?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/amoll)
+
 ## Pobieranie
 
 Najnowszą wersję znajdziesz w [Releases](https://github.com/syncstory/releases/releases/latest).
@@ -43,3 +45,9 @@ Zgłoś błąd w [Issues](https://github.com/syncstory/releases/issues/new). Pod
 - zrzut ekranu, jeśli to możliwe.
 
 Nie dołączaj do zgłoszenia swojej bazy Rekordboxa ani plików z muzyką.
+
+## Wesprzyj rozwój
+
+SYNCSTORY rozwija jedna osoba, po godzinach z DJ-ką i bibliotekami Rekordboxa. Jeśli program oszczędza Ci czas, możesz postawić mi kawę.
+
+[![Postaw mi kawę](https://img.shields.io/badge/Postaw%20mi%20kaw%C4%99-FF7448?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/amoll)

@@ -1,12 +1,12 @@
 # SYNCSTORY
 
-Program dla DJ-ów pracujących z Rekordboxem: analiza biblioteki, tagi i gatunki, energia utworów, kreator setów, Magic Sort, Automix oraz cue pointy.
+Program dla DJ-ów pracujących z Rekordboxem: analiza biblioteki, tagi i gatunki, energia utworów, kreator setów, Automix oraz cue pointy.
 
 To repozytorium służy do publikowania gotowych wersji programu. Kod źródłowy jest prywatny.
 
 ## Pobieranie
 
-Najnowszą wersję znajdziesz w [Releases](https://github.com/syncstory/releases/releases/latest) albo na stronie [pobierz.syncoff.club](https://pobierz.syncoff.club/).
+Najnowszą wersję znajdziesz w [Releases](https://github.com/syncstory/releases/releases/latest).
 
 | System | Plik |
 | --- | --- |

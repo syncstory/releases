@@ -34,6 +34,12 @@ Jeśli macOS nadal odmawia, otwórz **Ustawienia systemowe → Prywatność i oc
 
 Na macOS program nie aktualizuje się sam. Gdy jest nowsza wersja, pokaże pasek z przyciskiem **Pobierz nową wersję**. Pobierz plik `.dmg` i zainstaluj go tak jak za pierwszym razem: przeciągnij aplikację do folderu Programy i zastąp starą.
 
+## Wesprzyj SYNCSTORY
+
+SYNCSTORY jest darmowy, a robi go jedna osoba po godzinach. Jeśli oszczędza Ci czas przy układaniu setów, postaw mi kawę.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-postaw%20mi%20kaw%C4%99-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/amoll)
+
 ## Zgłaszanie błędów
 
 Zgłoś błąd w [Issues](https://github.com/syncstory/releases/issues/new). Podaj:

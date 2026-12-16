@@ -80,7 +80,7 @@ Na macOS program nie aktualizuje się sam. Gdy jest nowsza wersja, pokaże pasek
 ## FAQ
 
 **Windows pokazuje „System Windows ochronił ten komputer”.**
-Kliknij **Więcej informacji**, a potem **Uruchom mimo to**. Pobieraj instalator tylko z tego repozytorium albo z pobierz.syncoff.club.
+Kliknij **Więcej informacji**, a potem **Uruchom mimo to**. Pobieraj instalator tylko z tego repozytorium.
 
 **macOS mówi, że nie może otworzyć aplikacji.**
 Zobacz [Instalacja na macOS](#instalacja-na-macos-aplikacja-bez-podpisu-apple).

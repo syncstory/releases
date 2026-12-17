@@ -2,29 +2,30 @@
 
 # SYNCSTORY
 
-Darmowy (beta) program dla DJ-ów pracujących z Rekordboxem: analiza biblioteki, tagi i gatunki, energia utworów, kreator setów, Automix oraz cue pointy.
+Darmowy (beta) program dla DJ-ów pracujących z Rekordboxem: mapa Twojej biblioteki, tagi, energia utworów i cue pointy, a potem budowanie setu i gotowego miksu.
 
-![SYNCSTORY: energia utworów](docs/energia.png)
+![SYNCSTORY: mapa biblioteki według gatunków i energii](docs/kolekcja.png)
 
 [![Pobierz na Windows](https://img.shields.io/badge/Pobierz%20na-Windows-FF7448?style=for-the-badge)](https://github.com/syncstory/releases/releases/latest)
 [![Pobierz na macOS](https://img.shields.io/badge/Pobierz%20na-macOS-FF7448?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/syncstory/releases/releases/latest)
 
 ## Co zyskujesz
 
-- **Otagowana biblioteka bez klikania każdego utworu.** Program proponuje gatunki i tagi, a Ty je akceptujesz albo poprawiasz.
+- **Widzisz, co masz w kolekcji.** Ekran startowy to mapa skupisk: gatunki, podgatunki, a w nich utwory według energii albo emocji. Klikasz skupisko i jednym przyciskiem zaczynasz z niego set.
+- **Wiesz, czego Ci brakuje.** Program wskazuje braki w bibliotece i zbiera je w listę do diggingu.
+- **Otagowana biblioteka bez klikania każdego utworu.** Program proponuje gatunki i tagi, a Ty je akceptujesz albo poprawiasz, playlista po playliście, także z klawiatury.
 - **Energia każdego utworu w skali 1–5.** Program wylicza ją i dostraja do Twoich ocen.
 - **Cue pointy na frazach.** Program rozpoznaje m.in. groove, build i drop i proponuje, gdzie postawić cue.
-- **Set, który się klei.** Set Builder ocenia przejścia, harmonię, tempo i łuk energii oraz podpowiada, co poprawić.
-- **Szybki podgląd miksu.** Automix składa playlistę w set, który możesz odsłuchać i poprawić.
-- **Wiesz, co masz w kolekcji.** Gatunki, BPM, energia i mapa energii na jednym ekranie.
+- **Buduj historię.** Układasz set na kanwie, a analiza na żywo wyłapuje skoki tempa, tonacji i energii i podpowiada, na co zamienić utwór.
+- **Buduj mix.** Playlista albo gotowy set zamienia się w miks z przejściami, który poprawiasz na osi czasu i eksportujesz do WAV albo MP3 na SoundCloud czy YouTube.
 
 ## Zrzuty ekranu
 
 | | |
 | --- | --- |
-| ![Twoja kolekcja](docs/kolekcja.png) Twoja kolekcja | ![Biblioteka](docs/biblioteka.png) Biblioteka |
-| ![Propozycje tagów](docs/tagi.png) Propozycje tagów | ![Cue pointy i frazy](docs/cue-points.png) Cue pointy i frazy |
-| ![Analiza setu](docs/analiza-setu.png) Analiza setu | |
+| ![Biblioteka](docs/biblioteka.png) Biblioteka | ![Propozycje tagów](docs/tagi.png) Propozycje tagów |
+| ![Energia utworów](docs/energia.png) Energia utworów | ![Cue pointy i frazy](docs/cue-points.png) Cue pointy i frazy |
+| ![Buduj historię z analizą na żywo](docs/historia.png) Buduj historię z analizą na żywo | ![Buduj mix](docs/mix.png) Buduj mix |
 
 ## Wymagania
 

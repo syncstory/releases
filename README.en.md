@@ -2,29 +2,30 @@
 
 # SYNCSTORY
 
-A free (beta) app for DJs who use Rekordbox: library analysis, tags and genres, track energy, a set builder, Automix and cue points. The app interface is currently in Polish.
+A free (beta) app for DJs who use Rekordbox: a map of your library, tags, track energy and cue points, then set building and a finished mix. The app interface is currently in Polish.
 
-![SYNCSTORY: track energy](docs/energia.png)
+![SYNCSTORY: library map by genre and energy](docs/kolekcja.png)
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for-Windows-FF7448?style=for-the-badge)](https://github.com/syncstory/releases/releases/latest)
 [![Download for macOS](https://img.shields.io/badge/Download%20for-macOS-FF7448?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/syncstory/releases/releases/latest)
 
 ## What you get
 
-- **A tagged library without clicking through every track.** The app suggests genres and tags; you accept or correct them.
+- **See what is in your collection.** The start screen is a cluster map: genres, subgenres, and the tracks in them by energy or emotion. Click a cluster and start a set from it in one step.
+- **Know what is missing.** The app points out gaps in your library and collects them into a digging list.
+- **A tagged library without clicking through every track.** The app suggests genres and tags; you accept or correct them, playlist by playlist, from the keyboard if you like.
 - **Energy 1–5 for every track**, calculated by the app and tuned to your own ratings.
 - **Cue points on phrases.** It detects sections such as groove, build and drop and suggests where to put cues.
-- **A set that flows.** Set Builder scores transitions, harmony, tempo and the energy arc, and tells you what to improve.
-- **A quick mix preview.** Automix turns a playlist into a set you can listen to and edit.
-- **An overview of your collection.** Genres, BPM, energy and an energy map on one screen.
+- **Buduj historię (Build a story).** Arrange your set on a canvas. Live analysis flags jumps in tempo, key and energy and suggests tracks to swap in.
+- **Buduj mix (Build a mix).** Turn a playlist or a finished set into a mix with transitions, edit it on a timeline and export it to WAV or MP3 for SoundCloud or YouTube.
 
 ## Screenshots
 
 | | |
 | --- | --- |
-| ![Your collection](docs/kolekcja.png) Your collection | ![Library](docs/biblioteka.png) Library |
-| ![Tag suggestions](docs/tagi.png) Tag suggestions | ![Cue points and phrases](docs/cue-points.png) Cue points and phrases |
-| ![Set analysis](docs/analiza-setu.png) Set analysis | |
+| ![Library](docs/biblioteka.png) Library | ![Tag suggestions](docs/tagi.png) Tag suggestions |
+| ![Track energy](docs/energia.png) Track energy | ![Cue points and phrases](docs/cue-points.png) Cue points and phrases |
+| ![Build a story, with live analysis](docs/historia.png) Build a story, with live analysis | ![Build a mix](docs/mix.png) Build a mix |
 
 ## Requirements
 
